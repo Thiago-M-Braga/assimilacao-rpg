@@ -108,6 +108,16 @@ A discussão expôs o conflito entre o desejo de buscar possibilidades fora dos 
 
 Depois de conversarem, decidiram que voltariam a se encontrar com os amigos à noite, na fogueira.
 
+### Freya — o pesadelo de Luna
+
+Enquanto Mabel circulava pelo vilarejo para pegar o violão de Clark e avisar Ithan sobre o encontro noturno, Freya permaneceu na ala médica, observando a irmã enquanto ela dormia.
+
+Durante o sono, Luna teve um pesadelo. Freya percebeu que veias azuis começaram a surgir no pescoço da irmã. Ela acalmou Luna e, depois disso, as veias voltaram ao normal.
+
+Mais tarde, quando Freya estava saindo para encontrar Mabel na fogueira, encontrou Clara e contou o que havia visto. Clara demonstrou grande preocupação, correu até Luna e começou a examiná-la. Freya fez algumas perguntas, mas Clara não lhe deu outras explicações.
+
+**Informação importante:** Freya viu as veias azuis aparecerem no pescoço de Luna durante o pesadelo e desaparecerem depois que a irmã foi acalmada. Clara examinou Luna, mas não explicou a situação a Freya.
+
 ## 6. O encontro noturno — Clark, o violão e a fogueira
 
 Para o encontro da noite, o grupo elaborou um plano para pegar o violão de Clark e ajudar Clark a sair escondido da ala médica.
@@ -142,6 +152,8 @@ Não houve uma decisão definitiva sobre deixar o Ninho. A vontade de Ithan, a r
 - Mabel conversou com Fernando e Maria na cozinha.
 - Freya ajudou a mãe com os panos usados na noite anterior.
 - Freya cuidou das feridas de Luna a pedido de Dona Clara.
+- Enquanto Freya observava Luna dormir, a irmã teve um pesadelo e veias azuis surgiram em seu pescoço; depois que Freya a acalmou, as veias voltaram ao normal.
+- Freya contou a Clara sobre as veias azuis; Clara correu para examinar Luna, mas não explicou a situação a Freya.
 - Ithan inspecionou o motor e a bateria da Estação de Energia.
 - Ithan encontrou um buraco no muro e avisou Vicente antes de desligar a energia para consertá-lo.
 - Thomas caiu do lado de fora do muro, sofreu escoriações e foi puxado de volta por Ithan com uma corda, após testes de Força.
@@ -169,9 +181,10 @@ Estes pontos foram registrados porque podem ter consequências em sessões futur
 4. **A falta de itens no Armazém:** quais itens estão faltando e como a preocupação da família Ninho vai evoluir?
 5. **O silêncio de Mabel e Freya:** elas continuarão guardando para si o que ouviram no Armazém?
 6. **A doença:** como a conversa sobre Luna, Clark e a doença influenciará as decisões dos personagens?
-7. **A saída do Ninho:** Mabel, Freya, Ithan e Clark chegarão a um acordo sobre partir ou permanecer?
-8. **Clark fora da ala médica:** haverá consequências por ele ter saído escondido durante a noite?
-9. **O violão:** o plano para pegar o instrumento foi realizado; vale esclarecer em registro futuro se ele foi devolvido e como Clark reagiu ao encontro.
+7. **As veias azuis de Luna:** o que causou o aparecimento temporário das veias durante o pesadelo, e por que Clara não explicou a situação a Freya?
+8. **A saída do Ninho:** Mabel, Freya, Ithan e Clark chegarão a um acordo sobre partir ou permanecer?
+9. **Clark fora da ala médica:** haverá consequências por ele ter saído escondido durante a noite?
+10. **O violão:** o plano para pegar o instrumento foi realizado; vale esclarecer em registro futuro se ele foi devolvido e como Clark reagiu ao encontro.
 
 ---
 
