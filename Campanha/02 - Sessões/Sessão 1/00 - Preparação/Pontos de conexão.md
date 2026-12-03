@@ -37,26 +37,26 @@
 ---
 # 2. Freya Naevus
 
-| NPC                     | Pontos iniciais | Motivo / relação                                       |
-| ----------------------- | --------------- | ------------------------------------------------------ |
-| Elias Ninho             | 1               | Conhecimento comunitário.                              |
-| Davi Ninho              | 1               | Conhecimento comunitário.                              |
-| Elisa Ninho             | 1               | Conhecimento comunitário.                              |
-| Maria Evans             | 1               | Conhecimento comunitário.                              |
-| Fernando Evans          | 1               | Conhecimento comunitário.                              |
-| Breno Lane              | 1               | Conhecimento comunitário.                              |
-| Cecília Lane            | 1               | Conhecimento comunitário.                              |
-| Thomas Lane             | 1               | Conhecimento comunitário.                              |
-| **Dona Clara Fagundes** | 2               | Mentora e responsável por sua formação na Casa Médica. |
-| Marcio Fagundes         | 1               | Familiaridade pela convivência na Casa Médica.         |
-| Gael Noctua             | 1               | Conhecimento comunitário.                              |
-| Helena Noctua           | 1               | Conhecimento comunitário.                              |
-| Hugo Becker             | 1               | Conhecimento comunitário.                              |
-| Marta Becker            | 1               | Conhecimento comunitário.                              |
-| Clark Becker            | 2               | Contato pela rotina da Casa Médica e pelo acompanhamento de seu adoecimento. |
-| **Marina Azevedo**      | **3**           | Mãe. Relação familiar muito próxima.                   |
-| **Luna Azevedo**        | **3**           | Meia-irmã e principal motivação pessoal de Freya.      |
-| Vicente Murphy          | 1               | Conhecimento comunitário.                              |
+| NPC                     | Pontos iniciais | Motivo / relação                                                                                        |
+| ----------------------- | --------------- | ------------------------------------------------------------------------------------------------------- |
+| Elias Ninho             | 1               | Conhecimento comunitário.                                                                               |
+| Davi Ninho              | 1               | Conhecimento comunitário.                                                                               |
+| Elisa Ninho             | 1               | Conhecimento comunitário.                                                                               |
+| Maria Evans             | 1               | Conhecimento comunitário.                                                                               |
+| Fernando Evans          | 1               | Conhecimento comunitário.                                                                               |
+| Breno Lane              | 1               | Conhecimento comunitário.                                                                               |
+| Cecília Lane            | 1               | Conhecimento comunitário.                                                                               |
+| Thomas Lane             | 1               | Conhecimento comunitário.                                                                               |
+| **Dona Clara Fagundes** | 1               | Mentora e responsável por sua formação na Casa Médica.                                                  |
+| Marcio Fagundes         | 1               | Familiaridade pela convivência na Casa Médica.                                                          |
+| Gael Noctua             | 1               | Conhecimento comunitário.                                                                               |
+| Helena Noctua           | 1               | Conhecimento comunitário.                                                                               |
+| Hugo Becker             | 1               | Conhecimento comunitário.                                                                               |
+| Marta Becker            | 1               | Conhecimento comunitário.                                                                               |
+| Clark Becker            | 2               | Contato pela rotina da Casa Médica e pelo acompanhamento de seu adoecimento.                            |
+| **Marina Azevedo**      | **3**           | Mãe. Relação familiar muito próxima.                                                                    |
+| **Luna Azevedo**        | **3**           | Meia-irmã e principal motivação pessoal de Freya.                                                       |
+| Vicente Murphy          | 1               | Conhecimento comunitário.                                                                               |
 | Mabel Noctua            | 2               | Vínculo próximo entre personagens jogadores; detalhes específicos da relação ainda não foram definidos. |
 | Ithan Voos              | 2               | Vínculo próximo entre personagens jogadores; detalhes específicos da relação ainda não foram definidos. |
 
