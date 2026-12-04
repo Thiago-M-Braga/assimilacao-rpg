@@ -710,7 +710,14 @@ A quantidade de Pontos de Saúde por nível é calculada por 1 + Potência + Res
 
 Além do pacote, Vicente veste o casaco militar verde herdado de Artur Murphy. O casaco é uma lembrança pessoal, não um Artefato com propriedades especiais.
 
-Para a expedição, Elias pode autorizar uma arma comunitária e munição limitada, conforme a disponibilidade do Ninho. Esse equipamento pertence à comunidade e não deve ser tratado como posse permanente de Vicente.
+**Armamento pessoal:**
+
+- Uma pistola Glock.
+- Uma granada.
+
+O modelo específico da Glock, a quantidade de munição e o tipo de granada não foram definidos nesta ficha.
+
+Para a expedição, Elias ainda pode autorizar munição adicional, conforme a disponibilidade do Ninho. Esse suprimento pertence à comunidade e não deve ser tratado como posse permanente de Vicente.
 
 ### Referência rápida de testes
 
