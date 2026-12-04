@@ -197,9 +197,9 @@ Elias abre um mapa regional.
 >
 > “Vicente Murphy conduzirá a expedição. Ele conhece os perigos do exterior melhor do que qualquer um de nós e já aceitou essa responsabilidade.”
 >
-> “Precisaremos de mais três pessoas para acompanhá-lo. Se alguém deseja se oferecer, fale agora. Não vou obrigar ninguém a sair.”
+> “Precisaremos de mais três pessoas para acompanhá-lo. Hoje à noite, depois do anoitecer, faremos um sorteio público para definir os nomes.”
 >
-> “Se não tivermos voluntários suficientes, faremos um sorteio esta noite, depois do anoitecer. Os nomes sorteados receberão a responsabilidade de acompanhar Vicente.”
+> “Não é uma punição nem uma prova de coragem. É a forma que encontramos de dividir uma responsabilidade que pertence a todos nós. Os nomes sorteados terão a oportunidade de ajudar o Ninho a continuar existindo.”
 >
 > “Não estou pedindo heróis. Estou pedindo que ajudem o Ninho a continuar existindo.”
 
@@ -389,13 +389,13 @@ Elias sobe à plataforma. Espera a multidão silenciar.
 
 > **Elias:**
 >
-> “Durante a tarde, tive esperança de que alguns moradores se oferecessem. Não vou culpar ninguém por não ter feito isso. Sair do Ninho significa deixar para trás tudo o que conhecemos.”
+> “Sair do Ninho significa deixar para trás tudo o que conhecemos. Não espero que alguém esteja tranquilo diante disso.”
 >
 > “Mas a necessidade continua. O Armazém não vai encher sozinho. A expedição precisa partir.”
 >
-> “Vicente já está designado como guia. Agora precisamos escolher três pessoas para acompanhá-lo.”
+> “Vicente já está designado como guia. Agora vamos sortear os três nomes que o acompanharão.”
 >
-> “Os nomes estão na urna. O resultado será respeitado, mas ninguém será enviado à força contra uma condição que coloque sua vida ou a vida de outra pessoa em risco evidente. Se houver uma substituição voluntária e viável, vamos ouvi-la.”
+> “O resultado será respeitado, mas, se uma condição pessoal grave exigir uma substituição e alguém se oferecer por vontade própria, vamos ouvir. Não vou tratar uma criança ou uma pessoa em condição de saúde delicada como se fossem apenas números dentro de uma caixa.”
 >
 > “Elisa, pode começar.”
 
