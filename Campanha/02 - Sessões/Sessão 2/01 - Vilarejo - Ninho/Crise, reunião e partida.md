@@ -677,7 +677,7 @@ A decisão sobre o sorteio é narrativa, não um teste de sorte dos jogadores. O
 
 ## 12. Notas relacionadas
 
-- [[Sessão 1 — Resumo]]
+- [[Resumo — Day Play: Sessão 1]]
 - [[Referência Rápida]]
 - [[Missões iniciais]]
 - [[O Ninho]]
