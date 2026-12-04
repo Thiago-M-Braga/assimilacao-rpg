@@ -678,7 +678,7 @@ A decisão sobre o sorteio é narrativa, não um teste de sorte dos jogadores. O
 ## 12. Notas relacionadas
 
 - [[Resumo — Day Play: Sessão 1]]
-- [[Referência Rápida]]
+- [[02 - Sessões/Sessão 2/00 - Preparação/Referência Rápida|Referência Rápida]]
 - [[Missões iniciais]]
 - [[O Ninho]]
 - [[A Vida Cotidiana no Ninho]]
