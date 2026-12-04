@@ -48,9 +48,11 @@ Cenas possíveis:
 
 Quando a informação se espalhar ou os personagens questionarem a situação, Elias convoca uma reunião no centro do vilarejo. Ele anuncia a quantidade de comida restante e propõe uma expedição a Santa Aurora.
 
-Elias pede voluntários. Se os três personagens jogadores não se oferecerem, organiza um sorteio para a manhã seguinte. No resultado planejado, aparecem Thomas Lane, Maria Evans e um dos personagens jogadores. O dilema é permitir que uma criança e uma mulher no sétimo mês de gestação enfrentem uma jornada perigosa ou assumir o risco em seus lugares.
+Elias pede voluntários durante o anúncio do meio-dia. Se não houver voluntários suficientes, organiza o sorteio para aquela mesma noite. No resultado planejado, aparecem Thomas Lane, Maria Evans e Ithan Voos. O dilema é permitir que uma criança e uma mulher no sétimo mês de gestação enfrentem uma jornada perigosa ou assumir o risco em seus lugares.
 
-A intenção é que os jogadores se ofereçam para substituir Thomas e Maria. Não trate a substituição como fala obrigatória: dê espaço para debate e decisão. Se alguém propuser outra solução, avalie-a de verdade. O objetivo é que o grupo assuma a expedição por escolha.
+A intenção é que Mabel e Freya se ofereçam para substituir Thomas e Maria, enquanto Ithan aceita a convocação. Não trate a substituição como fala obrigatória: dê espaço para debate e decisão. Se alguém propuser outra solução, avalie-a de verdade. O objetivo é que os personagens assumam a expedição por escolha.
+
+A preparação detalhada, incluindo os diálogos do sino, o encontro com Vicente antes do sorteio, as reações familiares e o procedimento de abertura do Muro de Sucata, está em [[Crise, reunião e partida]] (Sessão 2).
 
 Vicente Murphy acompanha o grupo por sua experiência com armas e sobrevivência. Ele orienta e protege, mas não resolve os desafios no lugar dos personagens.
 
