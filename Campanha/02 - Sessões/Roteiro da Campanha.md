@@ -48,7 +48,7 @@ Cenas possíveis:
 
 Quando a informação se espalhar ou os personagens questionarem a situação, Elias convoca uma reunião no centro do vilarejo. Ele anuncia a quantidade de comida restante e propõe uma expedição a Santa Aurora.
 
-Elias pede voluntários durante o anúncio do meio-dia. Se não houver voluntários suficientes, organiza o sorteio para aquela mesma noite. No resultado planejado, aparecem Thomas Lane, Maria Evans e Ithan Voos. O dilema é permitir que uma criança e uma mulher no sétimo mês de gestação enfrentem uma jornada perigosa ou assumir o risco em seus lugares.
+Elias anuncia durante a reunião do meio-dia que haverá um sorteio público naquela mesma noite. No resultado planejado, aparecem Thomas Lane, Maria Evans e Ithan Voos. O dilema é permitir que uma criança e uma mulher no sétimo mês de gestação enfrentem uma jornada perigosa ou assumir o risco em seus lugares.
 
 A intenção é que Mabel e Freya se ofereçam para substituir Thomas e Maria, enquanto Ithan aceita a convocação. Não trate a substituição como fala obrigatória: dê espaço para debate e decisão. Se alguém propuser outra solução, avalie-a de verdade. O objetivo é que os personagens assumam a expedição por escolha.
 
