@@ -1,7 +1,7 @@
 ---
 tipo: referencia-rapida
 sessao: 2
-status: preparacao
+status: concluida
 visibilidade: mestre
 tags:
   - sessao
@@ -12,7 +12,7 @@ tags:
   - sorteio
 ---
 
-# Sessão 2 — Referência Rápida
+# Sessão 2 — Referência Rápida (concluída)
 
 ## Objetivo
 
@@ -146,3 +146,17 @@ Não transforme a lista em inventário obrigatório. Os jogadores escolhem o que
 - [[Mapa Regional do Vale do Rio Claro]]
 - [[Cidade de Santa Aurora]]
 - [[Roteiro da Campanha]]
+
+## Registro do que aconteceu
+
+- A sessão começou com a recapitulação da Sessão 1 e as tarefas cotidianas dos personagens.
+- Elias reuniu os moradores no centro do Ninho, explicou a crise e anunciou um sorteio para aquela noite.
+- Os personagens se voluntariaram durante o período após o anúncio, apesar da resistência dos pais e familiares.
+- À noite, treinaram armas com Vicente.
+- Na manhã seguinte, despediram-se de seus entes queridos, incluindo pais, Clark e Luna, e partiram.
+- A travessia até Santa Aurora durou três dias.
+- O grupo sobreviveu no caminho usando recursos naturais, incluindo água do rio e um peixe pescado durante a viagem.
+- O grupo enfrentou e matou a Onça Tatu. Freya ficou gravemente ferida e quase morreu; conferir sua ficha antes da próxima sessão.
+- A sessão terminou diante do mercado barricadado de Santa Aurora. O grupo ainda não entrou.
+
+**Ponto de retomada:** [[Referência Rápida — Sessão 3]].
