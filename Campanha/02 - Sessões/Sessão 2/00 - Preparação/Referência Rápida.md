@@ -51,7 +51,7 @@ Conduzir os personagens da manhã seguinte à fogueira até a primeira saída do
 ## Sorteio — planejamento original, não confirmado na execução
 
 > [!warning] Registro real
-> Elias anunciou o sorteio, mas os personagens se voluntariaram antes do treinamento com Vicente. O relato da Sessão 2 não confirma se o sorteio chegou a acontecer. Consulte [[Resumo — Day Play: Sessão 2]] para a versão efetiva.
+> Elias anunciou o sorteio, mas os personagens se voluntariaram antes do treinamento com Vicente. O relato da Sessão 2 não confirma se o sorteio chegou a acontecer. Consulte [[02 - Sessões/Sessão 2/Day Play - Sessão 2/Resumo|Resumo — Day Play: Sessão 2]] para a versão efetiva.
 
 
 > [!danger] Segredo do mestre
