@@ -64,6 +64,7 @@ tags:
 | [[Ficha da Onça Tatu]] | Registro do combate já ocorrido na Sessão 2; a criatura está morta |
 | [[Ficha do Primal Isolado]] | Encontro opcional/planejado ao sair do mercado |
 | [[Ficha da Manada de Primais]] | Se o grupo se aproximar ou enfrentar os moradores transformados no Ninho |
+| [[Outras estruturas]] | Apenas se decidirem explorar um segundo local na cidade e houver tempo |
 | [[Mercado, estoque e primeiro Primal]] | Pistas, corpos, fotografia, senha e recursos |
 | [[Retorno e incêndio do Ninho]] | Retorno, fogo, sobreviventes e encerramento |
 
