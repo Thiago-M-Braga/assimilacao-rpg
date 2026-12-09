@@ -13,6 +13,8 @@ tags:
 > [!note] Apoio opcional da Sessão 3
 > Esta nota é uma cópia de apoio para a sessão atual. Os locais são propostas de exploração, não fatos permanentes do cenário. Como a intenção é concluir o arco nesta sessão, use no máximo um local adicional e somente se houver tempo.
 
+# Outras estruturas de Santa Aurora
+
 > [!note] Conteúdo opcional para esta sessão
 > Santa Aurora é uma cidade grande e o material de cenário não fixa nomes, posições ou inventários de prédios específicos. Os locais abaixo são propostas de exploração para esta aventura. Use os que fizerem sentido, altere nomes e não trate os detalhes como cânone permanente sem decidir incorporá-los.
 
