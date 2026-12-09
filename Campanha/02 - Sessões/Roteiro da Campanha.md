@@ -60,7 +60,7 @@ Vicente Murphy acompanha o grupo por sua experiência com armas e sobrevivência
 
 A saída precisa ser uma cena importante. Ithan desliga a energia de todo o muro, as barreiras internas são retiradas, o portão é aberto, o grupo atravessa e o procedimento é revertido.
 
-A viagem a pé até Santa Aurora dura aproximadamente dois dias no ritmo cauteloso da expedição. A distância não é enorme, mas trilhas tomadas pela vegetação, desvios, silêncio, terreno irregular e decisões de acampamento tornam o avanço lento.
+A previsão inicial era de aproximadamente dois dias a pé. **Na execução da Sessão 2, a viagem levou três dias.** A distância não foi alterada; o tempo efetivo da expedição deve ser preservado na continuidade.
 
 Inclua pelo menos dois desafios diferentes: um físico ou ambiental, em que cooperação e escolha de rota importem; e outro psicológico ou moral, em que os personagens decidam se confiam em um som, vestígio ou pedido de ajuda que não compreendem. Combate pode acontecer, mas não deve ser a única forma de perigo.
 
@@ -133,7 +133,23 @@ Na cena do incêndio, recupere detalhes já apresentados: o som do muro, a cozin
 - O Armazém tem cerca de quinze dias de alimentos.
 - A próxima produção agrícola não ficará pronta a tempo.
 - Santa Aurora fica 14–18 km a leste, depois da ponte e da Mata da Margem.
-- A primeira expedição leva cerca de dois dias a pé.
+- A previsão inicial era de cerca de dois dias a pé; a expedição dos personagens levou efetivamente três dias.
 - Vicente acompanha os personagens.
 - Thomas tem 10 anos; Maria está no sétimo mês de gestação.
 - Nenhuma expedição anterior retornou ao Ninho. A jornada dos personagens é a primeira tentativa de sair com a intenção explícita de voltar trazendo recursos.
+
+
+## Registro de mesa — acontecimentos confirmados até a Sessão 2
+
+Este registro prevalece sobre os trechos de preparação quando houver diferença entre o plano e o que aconteceu na mesa.
+
+- A Sessão 2 começou com a recapitulação da Sessão 1, tarefas cotidianas e conversas com NPCs.
+- Elias reuniu os moradores no centro do Ninho, explicou a crise de mantimentos e anunciou que haveria um sorteio naquela noite.
+- Os personagens se voluntariaram antes do treinamento com Vicente, apesar da resistência dos pais e familiares. O relato da sessão não confirma se o sorteio chegou a acontecer.
+- Naquela noite, os personagens treinaram o uso de armas com Vicente.
+- Na manhã seguinte, despediram-se das pessoas importantes para eles, incluindo pais, Clark e Luna, e partiram acompanhados por Vicente.
+- A viagem até Santa Aurora levou três dias. Durante o caminho, beberam água do rio e pescaram um peixe para comer.
+- O grupo enfrentou e matou a Onça Tatu. Freya ficou gravemente ferida e quase morreu; seu estado precisa ser conferido na ficha antes da Sessão 3.
+- A Sessão 2 terminou diante do mercado barricadado de Santa Aurora. Os personagens ainda não entraram.
+
+A Sessão 3 retoma esse ponto e conduz o mercado, o primeiro Primal e o retorno ao Ninho em chamas. Os roteiros operacionais estão em [[Referência Rápida — Sessão 3]], [[Mercado, estoque e primeiro Primal]] e [[Retorno e incêndio do Ninho]].
