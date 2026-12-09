@@ -13,7 +13,7 @@ tags:
 # Ficha — Onça Tatu (ameaça já derrotada na Sessão 2)
 
 > [!danger] Somente para o mestre
- > Esta ficha contém informações e mecânicas da ameaça. Não compartilhe com os jogadores.
+> Esta ficha contém informações e mecânicas da ameaça. Não compartilhe com os jogadores.
 >
 > **Continuidade:** os personagens derrotaram e mataram a Onça Tatu durante a Sessão 2. Esta cópia fica disponível para consulta do confronto já ocorrido; não planeje um segundo encontro com a mesma criatura.
 
