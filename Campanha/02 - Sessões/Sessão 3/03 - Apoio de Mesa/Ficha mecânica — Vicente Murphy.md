@@ -149,9 +149,11 @@ Para a expedição, Elias ainda pode autorizar munição adicional, conforme a d
 
 As combinações são sugestões narrativas. A Aptidão final deve corresponder à ação descrita pelo jogador ou pelo Assimilador, conforme as regras do sistema.
 
-### Estado na Sessão 2
+### Estado após a Sessão 2
 
-Vicente já foi escolhido por Elias como guia e não participa do sorteio. Antes do sorteio, os personagens o encontram depois de beber bebida artesanal. Ele está embriagado e mais aberto a conversar, mas consciente. A bebida é um estado narrativo da cena, não uma penalidade mecânica automática definida nesta ficha.
+Vicente acompanhou Mabel, Freya e Ithan durante os três dias de travessia até Santa Aurora e participou do confronto com a Onça Tatu. O relato da sessão não informa ferimentos ou alterações mecânicas sofridas por ele. **Estado de referência da ficha:** S6 — Saudável, com 4 Pontos de Saúde; confirme com o mestre se houve dano durante o combate.
+
+O equipamento pessoal registrado inclui uma pistola Glock e uma granada. O modelo da pistola, o tipo de granada e a quantidade de munição não foram definidos.
 
 ## Notas relacionadas
 
