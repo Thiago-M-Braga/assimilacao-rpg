@@ -48,7 +48,11 @@ Conduzir os personagens da manhã seguinte à fogueira até a primeira saída do
 | 20h30 | Equipamentos e despedidas | [[Crise, reunião e partida#8. CENA 6 — Preparativos e despedidas|Preparativos e despedidas]] |
 | 21h00 | Ithan desliga o muro; o grupo atravessa o portão e segue à ponte | [[Crise, reunião e partida#9. CENA 7 — A abertura do Muro de Sucata|A abertura do Muro]] |
 
-## Resultado planejado do sorteio
+## Sorteio — planejamento original, não confirmado na execução
+
+> [!warning] Registro real
+> Elias anunciou o sorteio, mas os personagens se voluntariaram antes do treinamento com Vicente. O relato da Sessão 2 não confirma se o sorteio chegou a acontecer. Consulte [[Resumo — Day Play: Sessão 2]] para a versão efetiva.
+
 
 > [!danger] Segredo do mestre
 > O resultado preparado é Thomas Lane, Maria Evans e Ithan Voos. Mabel e Freya são convidadas a substituir Thomas e Maria. O grupo que efetivamente sai é Mabel, Freya, Ithan e Vicente.
