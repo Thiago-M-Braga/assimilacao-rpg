@@ -75,7 +75,7 @@ Esses pontos devem permanecer em aberto até serem confirmados pelo mestre ou pe
 
 ## Notas relacionadas
 
-- [[Referência Rápida — Sessão 2]]
+- [[02 - Sessões/Sessão 2/00 - Preparação/Referência Rápida|Referência Rápida — Sessão 2]]
 - [[Crise, reunião e partida]]
 - [[Referência Rápida — Sessão 3]]
 - [[Mercado, estoque e primeiro Primal]]
