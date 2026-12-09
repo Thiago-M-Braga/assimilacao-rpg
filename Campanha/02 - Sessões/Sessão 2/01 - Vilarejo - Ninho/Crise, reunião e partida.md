@@ -16,6 +16,9 @@ tags:
 
 # Sessão 2 — Crise, reunião e partida do Ninho
 
+> [!warning] Roteiro de preparação — consultar o registro real
+> Esta nota foi escrita antes da sessão e contém cenas planejadas, incluindo o sorteio. A execução real foi diferente em alguns pontos: os personagens se voluntariaram antes do treinamento com Vicente, partiram na manhã seguinte, levaram três dias até Santa Aurora e enfrentaram a Onça Tatu. Para saber o que efetivamente aconteceu, consulte [[Resumo — Day Play: Sessão 2]]. A Sessão 3 começa diante do mercado barricadado.
+
 > [!tip] Objetivo da sessão
 > Começar na manhã seguinte ao encontro na fogueira da Sessão 1. Mostrar a rotina dos personagens, revelar a gravidade da escassez, conduzir o anúncio de Elias, apresentar Vicente vulnerável antes do sorteio e fazer os personagens assumirem a expedição por escolha própria. A sessão termina com os três atravessando o portão do Ninho.
 
