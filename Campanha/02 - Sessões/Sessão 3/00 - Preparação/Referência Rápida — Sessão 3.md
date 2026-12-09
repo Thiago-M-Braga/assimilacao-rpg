@@ -121,7 +121,7 @@ A Sessão 3 encerra o arco inicial do Ninho. O destino seguinte do grupo e dos p
 
 ## Notas relacionadas
 
-- [[Resumo — Day Play: Sessão 2]]
+- [[02 - Sessões/Sessão 2/Day Play - Sessão 2/Resumo|Resumo — Day Play: Sessão 2]]
 - [[Mercado, estoque e primeiro Primal]]
 - [[Retorno e incêndio do Ninho]]
 - [[Ficha mecânica — Vicente Murphy]]
