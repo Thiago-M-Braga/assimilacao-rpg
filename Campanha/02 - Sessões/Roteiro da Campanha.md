@@ -153,3 +153,37 @@ Este registro prevalece sobre os trechos de preparação quando houver diferenç
 - A Sessão 2 terminou diante do mercado barricadado de Santa Aurora. Os personagens ainda não entraram.
 
 A Sessão 3 retoma esse ponto e conduz o mercado, o primeiro Primal e o retorno ao Ninho em chamas. Os roteiros operacionais estão em [[Referência Rápida — Sessão 3]], [[Mercado, estoque e primeiro Primal]] e [[Retorno e incêndio do Ninho]].
+
+
+## Registro de mesa — acontecimentos confirmados na Sessão 3
+
+Este registro descreve o que ocorreu na mesa e prevalece sobre os atos planejados acima sempre que houver divergência.
+
+- O grupo investigou o mercado por fora e tentou acessar o prédio pelo topo. Freya e Ithan começaram a descer por uma ventilação, mas Freya desistiu no meio do caminho. Eles retornaram ao topo e deixaram a corda no local. Ithan perdeu sua corda de 15 metros.
+- O grupo removeu entulho da entrada. Ithan escalou os destroços para alcançar as barreiras de madeira que bloqueavam os vidros, permitindo a entrada.
+- Encontraram os corpos do casal que havia se abrigado no mercado. A mulher havia sido infectada; o homem a matou e depois tirou a própria vida.
+- Uma Polaroid do casal, com uma data no verso, forneceu a informação usada para abrir o cofre atrás do caixa.
+- O estoque continha aproximadamente 124 latas de comida, alguns remédios, papéis e canetas. Ithan construiu um carrinho de mão improvisado para transportar as caixas.
+- Um Assimilado seguiu o grupo sem ser percebido inicialmente. Os personagens o mataram a tiros, mas os disparos atraíram uma horda da cidade.
+- Durante a fuga, Ithan ficou com apenas 1 Ponto de Saúde. Freya e Mabel conseguiram se afastar antes. Vicente se sacrificou para salvar Ithan e entregou sua arma e sua granada ao grupo. Vicente morreu.
+- O grupo passou aproximadamente mais dois dias na floresta. Ithan descansou para se recuperar; Freya e Mabel procuraram frutas e plantas úteis.
+- Encontraram um sapo gigante com um cogumelo nas costas, que liberou poeira alucinógena. Os personagens foram afetados temporariamente e depois voltaram ao normal.
+- Ao chegar ao Ninho, encontraram o vilarejo em chamas, casas queimadas, muitos moradores mortos e outros transformados. Havia símbolos marcados em diferentes lugares; Freya reconheceu neles o mesmo símbolo de seu colar.
+- Encontraram Dona Clara viva, mas seguiram em direção à enfermaria para procurar Clark e Luna. Clara foi deixada para trás, morreu e se tornou uma Assimilada.
+- Depois de confrontos com moradores transformados, encontraram Hugo vivo, lutando contra a própria esposa e relutando em matá-la. Ithan matou a esposa de Hugo; Hugo recuperou parte da consciência e fugiu com o grupo.
+- Uma horda de moradores transformados perseguiu os sobreviventes. Ithan usou a granada que Vicente havia entregue, matando ou atrasando as criaturas e destruindo ou inutilizando a ponte.
+- O grupo conseguiu escapar e desabou chorando na floresta. A Sessão 3 terminou nesse ponto.
+
+### Consequências e pendências após a Sessão 3
+
+- **Vicente Murphy:** morto durante o sacrifício na fuga. Atualizar sua ficha narrativa e mecânica para refletir o falecimento, preservando o histórico e o equipamento entregue.
+- **Dona Clara Fagundes:** morreu depois de ser deixada para trás e tornou-se uma Assimilada.
+- **Hugo Becker:** sobrevivente confirmado; fugiu com o grupo.
+- **Clark, Luna e família de Mabel:** destinos não confirmados no relato. Não registrar como mortos ou vivos até confirmação.
+- **Ponte:** destruída ou inutilizada pela granada; confirmar o estado exato quando necessário.
+- **Recursos:** aproximadamente 124 latas de comida, remédios, papéis e canetas foram recuperados. Destino final do carrinho e da carga precisa ser confirmado.
+- **Ithan:** ficou com 1 Ponto de Saúde durante a fuga; condição final após descanso precisa ser atualizada.
+- **Freya e Mabel:** Pontos de Saúde finais não informados.
+- **Mistério:** causa do incêndio, dos símbolos e da transformação permanece desconhecida.
+
+O resumo completo da sessão está em [[Sessão 3/Day Play - Sessão 3/Resumo|Resumo — Day Play: Sessão 3]].
