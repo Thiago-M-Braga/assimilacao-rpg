@@ -1,7 +1,7 @@
 ---
 tipo: referencia-rapida
 sessao: 3
-status: preparacao
+status: concluida
 visibilidade: mestre
 tags:
   - sessao
@@ -14,8 +14,8 @@ tags:
 
 # Sessão 3 — Referência Rápida
 
-> [!tip] Objetivo da sessão
-> Retomar diante do mercado barricadado, obter os mantimentos, enfrentar ou evitar o primeiro Primal, retornar ao Ninho e descobrir que o vilarejo está em chamas. Esta sessão encerra o arco inicial do Ninho.
+ > [!success] Sessão concluída
+> A sessão terminou com o grupo fugindo do Ninho em chamas, acompanhado por Hugo. Vicente e Dona Clara morreram; a ponte foi destruída ou inutilizada para impedir a passagem da horda. O registro efetivo está em [[Day Play - Sessão 3/Resumo|Resumo — Day Play: Sessão 3]].
 
 ## Ponto de partida
 
@@ -129,3 +129,34 @@ A Sessão 3 encerra o arco inicial do Ninho. O destino seguinte do grupo e dos p
 - [[Ficha do Primal Isolado]]
 - [[Ficha da Manada de Primais]]
 - [[Roteiro da Campanha]]
+
+
+## Registro rápido — resultado efetivo
+
+- **Mercado:** entrada pelo acesso frontal após investigação do topo e remoção de entulho.
+- **Corda:** Ithan deixou a corda de 15 metros no mercado.
+- **Recursos:** aproximadamente 124 latas de comida, alguns remédios, papéis e canetas.
+- **Transporte:** Ithan construiu um carrinho de mão improvisado.
+- **Ameaça:** o grupo matou um Assimilado a tiros; os disparos atraíram uma horda.
+- **Vicente Murphy:** morreu ao se sacrificar para salvar Ithan. Entregou sua arma e granada ao grupo.
+- **Ithan:** ficou com 1 Ponto de Saúde durante a fuga.
+- **Retorno:** aproximadamente dois dias adicionais de viagem pela floresta; encontro com um sapo gigante que liberava poeira alucinógena.
+- **Ninho:** encontrado em chamas, com muitos moradores mortos ou transformados.
+- **Símbolos:** marcas no vilarejo correspondiam ao símbolo do colar de Freya.
+- **Dona Clara:** deixada para trás, morreu e se tornou uma Assimilada.
+- **Hugo:** encontrado vivo; Ithan matou a esposa dele e Hugo fugiu com o grupo.
+- **Ponte:** Ithan usou a granada de Vicente para matar ou atrasar a horda e destruir ou inutilizar a ponte.
+- **Fim:** grupo escapou e desabou chorando na floresta.
+
+## Pendências para a continuidade
+
+- Confirmar o destino de Clark, Luna e da família de Mabel.
+- Confirmar se houve outros sobreviventes além de Hugo.
+- Atualizar as condições finais e Pontos de Saúde de Ithan, Freya e Mabel.
+- Definir o estado da ponte e o destino do carrinho e dos mantimentos.
+- Atualizar a ficha de Vicente como falecido e a situação de Dona Clara.
+- Investigar futuramente os símbolos, o incêndio e a transformação dos moradores.
+
+## Resumo efetivo
+
+[[Day Play - Sessão 3/Resumo|Resumo — Day Play: Sessão 3]]
