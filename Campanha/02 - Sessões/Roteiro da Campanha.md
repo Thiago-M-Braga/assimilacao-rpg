@@ -88,7 +88,7 @@ A volta é mais lenta por causa do peso do carrinho. Use momentos de conversa, c
 
 Quando estiverem perto do Ninho, veem fumaça e fogo. Ao se aproximarem, descobrem o vilarejo em chamas. Muitos moradores estão transformados e atacam qualquer pessoa que se aproxime. O muro já não oferece a segurança de antes.
 
-Haverá no máximo dois sobreviventes não transformados entre os moradores que ficaram. Escolha-os considerando os vínculos que os jogadores construíram e as oportunidades reais de resgate. O grupo pode tentar resgatar alguém, enfrentar as criaturas, recuperar alguma coisa ou fugir.
+Na execução da sessão, não houve sobreviventes entre os moradores que ficaram: todos morreram, seja diretamente ou após se tornarem Assimilados. Escolha-os considerando os vínculos que os jogadores construíram e as oportunidades reais de resgate. O grupo pode tentar resgatar alguém, enfrentar as criaturas, recuperar alguma coisa ou fugir.
 
 Encerre quando a decisão imediata tiver consequência clara. A causa do incêndio e da transformação não deve ser explicada nesse momento.
 
