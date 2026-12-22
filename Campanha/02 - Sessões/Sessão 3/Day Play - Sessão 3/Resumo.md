@@ -18,7 +18,7 @@ tags:
 
 ## Resultado geral
 
-A Sessão 3 começou diante do mercado barricadado de Santa Aurora, onde o grupo havia encerrado a Sessão 2. Os personagens conseguiram entrar, encontraram um grande estoque de mantimentos e iniciaram o retorno ao Ninho. No caminho, foram perseguidos por Assimilados; Vicente Murphy se sacrificou para salvar Ithan. Ao chegarem ao Ninho, encontraram o vilarejo em chamas e enfrentaram moradores transformados. Hugo foi o único sobrevivente confirmado que conseguiu fugir com o grupo. A sessão terminou depois que Ithan utilizou a granada recebida de Vicente para destruir ou inutilizar a ponte e impedir a passagem da horda.
+A Sessão 3 começou diante do mercado barricadado de Santa Aurora, onde o grupo havia encerrado a Sessão 2. Os personagens conseguiram entrar, encontraram um grande estoque de mantimentos e iniciaram o retorno ao Ninho. No caminho, foram perseguidos por Assimilados; Vicente Murphy se sacrificou para salvar Ithan. Ao chegarem ao Ninho, encontraram o vilarejo em chamas e enfrentaram moradores transformados. Todos os moradores do Ninho morreram durante a tragédia, seja pela morte direta ou pela transformação em Assimilados. Os únicos sobreviventes que deixaram o vilarejo foram Mabel, Ithan, Freya e Hugo, que foi resgatado pelo grupo. A sessão terminou depois que Ithan utilizou a granada recebida de Vicente para destruir ou inutilizar a ponte e impedir a passagem da horda.
 
 ## 1. Investigação e entrada no mercado
 
@@ -77,7 +77,7 @@ O grupo correu para dentro do vilarejo, cada personagem seguindo em direção à
 - Ithan foi em direção à enfermaria, procurando Clark.
 - Freya foi procurar Luna, sua irmã, também na enfermaria.
 
-Encontraram casas queimadas e muitos moradores mortos. Também perceberam símbolos marcados em diferentes pontos do vilarejo. Freya reconheceu que o símbolo era o mesmo que estava gravado no colar que havia recebido de seu pai.
+Encontraram casas queimadas e moradores mortos ou transformados. Ao final, ficou confirmado que nenhum morador do Ninho sobreviveu: os que não morreram diretamente foram transformados em Assimilados, condição considerada morte para o registro da campanha. Também perceberam símbolos marcados em diferentes pontos do vilarejo. Freya reconheceu que o símbolo era o mesmo que estava gravado no colar que havia recebido de seu pai.
 
 A causa dos símbolos, do incêndio e da transformação dos moradores não foi descoberta durante a sessão.
 
@@ -85,7 +85,7 @@ A causa dos símbolos, do incêndio e da transformação dos moradores não foi 
 
 Durante a busca, o grupo encontrou Dona Clara ainda viva. Entretanto, a urgência de encontrar Clark e Luna falou mais alto, e os personagens seguiram em direção à enfermaria, deixando Clara para trás.
 
-Dona Clara acabou morrendo e se tornando uma Assimilada.
+Dona Clara acabou morrendo e se tornando uma Assimilada. Sua transformação não altera o destino final confirmado: ela também está morta.
 
 ## 8. Os moradores transformados e Hugo
 
@@ -95,8 +95,7 @@ Durante esses confrontos, encontraram Hugo, pai de Clark, ainda vivo. Ele estava
 
 Ithan matou a esposa de Hugo. Depois disso, Hugo pareceu recuperar parte da consciência e conseguiu fugir do vilarejo junto com os personagens.
 
-**Sobreviventes confirmados que deixaram o Ninho com o grupo:** Hugo.  
-O destino de Clark, Luna e dos demais moradores procurados não foi confirmado neste relato e permanece em aberto.
+**Únicos sobreviventes confirmados do desastre que deixaram o Ninho:** Mabel, Ithan, Freya e Hugo. Todos os demais moradores morreram, diretamente ou após se tornarem Assimilados.
 
 ## 9. A ponte e o fim da fuga
 
@@ -119,7 +118,7 @@ Depois de escapar, os personagens desabaram emocionalmente no meio da floresta, 
 - Vicente Murphy morreu ao se sacrificar para salvar Ithan.
 - Vicente entregou sua arma e sua granada ao grupo antes de morrer.
 - Ithan terminou a fuga com apenas 1 Ponto de Saúde, conforme o relato da sessão.
-- O grupo encontrou o Ninho em chamas e muitos moradores mortos ou transformados.
+- O grupo encontrou o Ninho em chamas. Todos os moradores que ficaram no vilarejo morreram: alguns diretamente, outros após se transformarem em Assimilados.
 - Símbolos encontrados no vilarejo correspondiam ao símbolo do colar de Freya.
 - Dona Clara morreu depois de ser deixada para trás e tornou-se uma Assimilada.
 - Ithan matou a esposa de Hugo.
