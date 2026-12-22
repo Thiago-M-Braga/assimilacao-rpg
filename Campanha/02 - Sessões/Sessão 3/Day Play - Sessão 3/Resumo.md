@@ -18,7 +18,7 @@ tags:
 
 ## Resultado geral
 
-A Sessão 3 começou diante do mercado barricadado de Santa Aurora, onde o grupo havia encerrado a Sessão 2. Os personagens conseguiram entrar, encontraram um grande estoque de mantimentos e iniciaram o retorno ao Ninho. No caminho, foram perseguidos por Assimilados; Vicente Murphy se sacrificou para salvar Ithan. Ao chegarem ao Ninho, encontraram o vilarejo em chamas e enfrentaram moradores transformados. Todos os moradores do Ninho morreram durante a tragédia, seja pela morte direta ou pela transformação em Assimilados. Os únicos sobreviventes que deixaram o vilarejo foram Mabel, Ithan, Freya e Hugo, que foi resgatado pelo grupo. A sessão terminou depois que Ithan utilizou a granada recebida de Vicente para destruir ou inutilizar a ponte e impedir a passagem da horda.
+A Sessão 3 começou diante do mercado barricadado de Santa Aurora, onde o grupo havia encerrado a Sessão 2. Os personagens conseguiram entrar, encontraram um grande estoque de mantimentos e iniciaram o retorno ao Ninho. No caminho, foram perseguidos por Assimilados; Vicente Murphy se sacrificou para salvar Ithan. Ao chegarem ao Ninho, encontraram o vilarejo em chamas e enfrentaram moradores transformados. Os moradores que permaneceram no Ninho morreram durante a tragédia, seja diretamente ou pela transformação em Assimilados, com exceção de Clark Becker, que foi sequestrado pelas três pessoas que haviam sido convidadas a entrar na comunidade. Luna morreu. Os únicos que conseguiram escapar do Ninho e seguir com o grupo foram Mabel, Ithan, Freya e Hugo, que foi resgatado. A sessão terminou depois que Ithan utilizou a granada recebida de Vicente para destruir ou inutilizar a ponte e impedir a passagem da horda.
 
 ## 1. Investigação e entrada no mercado
 
@@ -77,9 +77,9 @@ O grupo correu para dentro do vilarejo, cada personagem seguindo em direção à
 - Ithan foi em direção à enfermaria, procurando Clark.
 - Freya foi procurar Luna, sua irmã, também na enfermaria.
 
-Encontraram casas queimadas e moradores mortos ou transformados. Ao final, ficou confirmado que nenhum morador do Ninho sobreviveu: os que não morreram diretamente foram transformados em Assimilados, condição considerada morte para o registro da campanha. Também perceberam símbolos marcados em diferentes pontos do vilarejo. Freya reconheceu que o símbolo era o mesmo que estava gravado no colar que havia recebido de seu pai.
+Encontraram casas queimadas e moradores mortos ou transformados. Os símbolos estavam marcados em diferentes pontos do vilarejo. Freya reconheceu que eram iguais ao símbolo gravado no colar que havia recebido de seu pai.
 
-A causa dos símbolos, do incêndio e da transformação dos moradores não foi descoberta durante a sessão.
+A verdade conhecida pelo mestre é que, durante os nove dias em que o grupo esteve fora, três pessoas foram convidadas a entrar no Ninho. Elas marcaram o símbolo em diferentes lugares, sequestraram Clark e deram início aos acontecimentos que culminaram no incêndio e na tragédia. Luna morreu. Os moradores que permaneceram no Ninho morreram diretamente ou se tornaram Assimilados; Clark é a exceção, pois foi sequestrado e não deve ser considerado morto. Os personagens ainda não necessariamente conhecem toda essa explicação.
 
 ## 7. Dona Clara
 
@@ -95,7 +95,7 @@ Durante esses confrontos, encontraram Hugo, pai de Clark, ainda vivo. Ele estava
 
 Ithan matou a esposa de Hugo. Depois disso, Hugo pareceu recuperar parte da consciência e conseguiu fugir do vilarejo junto com os personagens.
 
-**Únicos sobreviventes confirmados do desastre que deixaram o Ninho:** Mabel, Ithan, Freya e Hugo. Todos os demais moradores morreram, diretamente ou após se tornarem Assimilados.
+**Únicos sobreviventes confirmados que escaparam do Ninho:** Mabel, Ithan, Freya e Hugo. Clark foi sequestrado e seu destino posterior permanece desconhecido. Luna morreu. Todos os demais moradores que permaneceram no Ninho morreram diretamente ou após se tornarem Assimilados.
 
 ## 9. A ponte e o fim da fuga
 
@@ -128,10 +128,9 @@ Depois de escapar, os personagens desabaram emocionalmente no meio da floresta, 
 
 ## Pontos que permanecem em aberto
 
-- O destino de Clark e Luna não foi confirmado.
-- O destino da mãe e dos demais familiares de Mabel não foi confirmado.
-- O destino individual dos outros moradores do Ninho não foi estabelecido.
-- Não foi confirmado se havia outros sobreviventes além de Hugo.
+- Clark foi sequestrado pelas três pessoas que haviam sido convidadas a entrar no Ninho durante a ausência do grupo; seu paradeiro e sua condição posterior permanecem desconhecidos.
+- Luna morreu durante a tragédia.
+- Os demais moradores que permaneceram no Ninho morreram diretamente ou se tornaram Assimilados. Os únicos que escaparam foram Mabel, Ithan, Freya e Hugo.
 - Não foi estabelecido se a ponte foi completamente destruída ou apenas ficou intransitável.
 - Não foram informados os Pontos de Saúde finais de Freya e Mabel.
 - A condição de Ithan após o descanso e ao fim da sessão precisa ser atualizada na ficha.
