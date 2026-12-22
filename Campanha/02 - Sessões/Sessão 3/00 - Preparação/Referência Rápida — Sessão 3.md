@@ -38,7 +38,7 @@ tags:
 | Estoque do mercado | Aproximadamente 2 meses de abastecimento do Ninho |
 | Data na fotografia | 21/09/2077 |
 | Senha do estoque | 21092077 |
-| Sobreviventes não transformados no Ninho | No máximo 2 entre os moradores que ficaram |
+| Sobreviventes do desastre | Mabel, Ithan, Freya e Hugo; todos os demais moradores morreram ou se tornaram Assimilados |
 | Onça Tatu | Morta na Sessão 2 |
 | Freya | Ferimentos graves; estado atual precisa ser conferido |
 
@@ -89,7 +89,7 @@ O modelo específico da Glock, a munição disponível e o tipo de granada não 
 - O carrinho improvisado pode ser necessário para transportar a carga.
 - O primeiro Primal deve parecer uma pessoa antes de atacar.
 - No retorno, o Ninho estará em chamas e muitos moradores estarão transformados.
-- No máximo dois moradores que ficaram no Ninho podem ser encontrados vivos e não transformados.
+- Todos os moradores que ficaram no Ninho morreram, diretamente ou após se tornarem Assimilados. Os únicos sobreviventes do desastre são Mabel, Ithan, Freya e Hugo.
 - A causa do incêndio e da transformação não deve ser explicada.
 
 ## Moradores que ficaram no Ninho
@@ -141,7 +141,7 @@ A Sessão 3 encerra o arco inicial do Ninho. O destino seguinte do grupo e dos p
 - **Vicente Murphy:** morreu ao se sacrificar para salvar Ithan. Entregou sua arma e granada ao grupo.
 - **Ithan:** ficou com 1 Ponto de Saúde durante a fuga.
 - **Retorno:** aproximadamente dois dias adicionais de viagem pela floresta; encontro com um sapo gigante que liberava poeira alucinógena.
-- **Ninho:** encontrado em chamas, com muitos moradores mortos ou transformados.
+- **Ninho:** encontrado em chamas. Todos os moradores que ficaram morreram, diretamente ou após se tornarem Assimilados.
 - **Símbolos:** marcas no vilarejo correspondiam ao símbolo do colar de Freya.
 - **Dona Clara:** deixada para trás, morreu e se tornou uma Assimilada.
 - **Hugo:** encontrado vivo; Ithan matou a esposa dele e Hugo fugiu com o grupo.
